@@ -42,3 +42,5 @@ Desenvolvido em **Node.js**, ele adota uma **arquitetura em camadas** pensada pa
 - Estruturação de projetos escaláveis por camadas
 
 ---
+
+![Imagem de Uso QR Code](assets/img/image1.png)
